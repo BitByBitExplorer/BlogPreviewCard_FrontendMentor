@@ -1,6 +1,8 @@
-* {
-    border: 1px solid red;
+*{
+margin: 0;
+padding: 0;
 }
+
 html {
     display: block;
     box-sizing: border-box;
@@ -22,15 +24,17 @@ main {
 }
 
 .card_container {
-    min-width: 336px;
-    max-width: 336px;
+    max-width: 356px;
     background-color: hsl(0, 0%, 100%);
-    padding: 10px;
+    border: 2px solid hsl(0, 0%, 7%);
+    padding: 20px;
     border-radius: 5%;
     position: relative;
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
     box-shadow: 3px 3px 0px 3px hsl(0, 0%, 7%);
+    gap: 20px;
 }
 
 .card_illustration {
@@ -38,24 +42,51 @@ main {
 }
 
 .card_tag {
-    max-width: 20%;
     padding: 5px;
     background-color: hsl(47, 88%, 63%);
     border-radius: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-weight: bold;
+}
+
+.card_date {
+    font-size: 14px;
+    color: hsl(0, 0%, 7%);
+}
+
+h2 a{
+    text-decoration: none;
+    color: hsl(0, 0%, 7%);
+}
+
+h2 a:hover {
+    cursor: pointer;
+    color: hsl(47, 88%, 63%);
+}
+
+h2 a:focus {
+    color: hsl(47, 88%, 63%);
+}
+
+.card_text {
+    color: hsl(0, 0%, 42%);
+    line-height: 25px;
 }
 
 .author {
     display: flex;
     align-items: center;
     font-weight: bold;
-    gap: 10px;
+    gap: 8px;
 }
 
 .attribution { 
     font-size: 0.6875rem; 
     text-align: center; 
     position: fixed;
-    bottom: 0;
+    bottom: 20px;
     justify-self: center;
 }
 
